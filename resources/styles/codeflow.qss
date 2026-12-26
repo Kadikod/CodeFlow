@@ -1,0 +1,179 @@
+* {
+    font-family: "Segoe UI", sans-serif;
+    font-size: 14px;
+    color: #e7ecf3;
+}
+
+QMainWindow,
+QWidget#root {
+    background: #0f1419;
+}
+
+QWidget#header {
+    background: #12181f;
+    border-bottom: 1px solid #2a3544;
+}
+
+QLabel#brand {
+    font-size: 22px;
+    font-weight: bold;
+    color: #f4f7fb;
+}
+
+QLabel#tagline,
+QLabel#muted {
+    color: #8b9bb4;
+}
+
+QLabel#pageTitle {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+QLabel#sectionHeading {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+QLabel#statValue {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+QLabel#stepLabel {
+    font-size: 14px;
+    font-weight: bold;
+    color: #f4f7fb;
+}
+
+QLabel#bodyText {
+    color: #d5deea;
+    font-size: 14px;
+}
+
+QLabel#milestone {
+    color: #f0d78c;
+}
+
+QListWidget#sidebar {
+    background: #12181f;
+    border: none;
+    border-right: 1px solid #2a3544;
+    outline: none;
+    padding: 12px 8px;
+}
+
+QListWidget#sidebar::item {
+    background: transparent;
+    color: #d5deea;
+    padding: 10px 12px;
+    margin: 2px 4px;
+    border-radius: 8px;
+}
+
+QListWidget#sidebar::item:selected {
+    background: #1c3f66;
+    color: #ffffff;
+}
+
+QListWidget#sidebar::item:hover:!selected {
+    background: #1a2332;
+}
+
+QWidget#infoPanel {
+    background: #141b24;
+    border-left: 1px solid #2a3544;
+}
+
+QWidget#toolbar {
+    background: #12181f;
+    border-top: 1px solid #2a3544;
+}
+
+QFrame#statCard {
+    background: #1a2332;
+    border: 1px solid #2a3544;
+    border-radius: 12px;
+}
+
+QPushButton {
+    background: #243044;
+    color: #e7ecf3;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 8px 14px;
+}
+
+QPushButton:hover {
+    background: #2c3c54;
+}
+
+QPushButton:pressed {
+    background: #1c3f66;
+}
+
+QPushButton:focus {
+    border: 1px solid #3d8bfd;
+}
+
+QPushButton#cardButton {
+    background: #1a2332;
+    text-align: left;
+    padding: 16px;
+    min-height: 64px;
+    font-size: 15px;
+}
+
+QListWidget {
+    background: #1a2332;
+    border: 1px solid #2a3544;
+    border-radius: 8px;
+    outline: none;
+}
+
+QListWidget::item {
+    padding: 8px 10px;
+}
+
+QListWidget::item:selected {
+    background: #1c3f66;
+    color: #ffffff;
+}
+
+QProgressBar {
+    background: #1a2332;
+    border: 1px solid #2a3544;
+    border-radius: 6px;
+    min-height: 14px;
+    max-height: 14px;
+}
+
+QProgressBar::chunk {
+    background: #3d8bfd;
+    border-radius: 5px;
+}
+
+QSlider::groove:horizontal {
+    height: 6px;
+    background: #2a3544;
+    border-radius: 3px;
+}
+
+QSlider::handle:horizontal {
+    width: 16px;
+    margin: -6px 0;
+    background: #3d8bfd;
+    border-radius: 8px;
+}
+
+QStatusBar {
+    background: #0c1016;
+    color: #8b9bb4;
+}
+
+QToolTip {
+    background: #1a2332;
+    color: #e7ecf3;
+    border: 1px solid #3d8bfd;
+    padding: 4px 6px;
+}

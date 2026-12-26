@@ -1,0 +1,79 @@
+{
+    "version": 6,
+    "configurePresets": [
+        {
+            "name": "mingw-debug",
+            "displayName": "Windows MinGW Debug (Qt 6.12)",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/build/ninja-debug",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Debug",
+                "CMAKE_PREFIX_PATH": "C:/Qt/6.12.0/mingw_64",
+                "CMAKE_C_COMPILER": "C:/Qt/Tools/mingw1310_64/bin/gcc.exe",
+                "CMAKE_CXX_COMPILER": "C:/Qt/Tools/mingw1310_64/bin/g++.exe",
+                "CMAKE_MAKE_PROGRAM": "C:/Qt/Tools/Ninja/ninja.exe",
+                "CODEFLOW_BUILD_UI": "ON",
+                "CODEFLOW_BUILD_TESTS": "ON"
+            }
+        },
+        {
+            "name": "mingw-release",
+            "displayName": "Windows MinGW Release (Qt 6.12)",
+            "inherits": "mingw-debug",
+            "binaryDir": "${sourceDir}/build/ninja-release",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Release"
+            }
+        },
+        {
+            "name": "core-only",
+            "displayName": "Algorithm core without Qt",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/build/core-only",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Debug",
+                "CMAKE_C_COMPILER": "C:/Qt/Tools/mingw1310_64/bin/gcc.exe",
+                "CMAKE_CXX_COMPILER": "C:/Qt/Tools/mingw1310_64/bin/g++.exe",
+                "CMAKE_MAKE_PROGRAM": "C:/Qt/Tools/Ninja/ninja.exe",
+                "CODEFLOW_BUILD_UI": "OFF",
+                "CODEFLOW_BUILD_TESTS": "OFF"
+            }
+        }
+    ],
+    "buildPresets": [
+        {
+            "name": "mingw-debug",
+            "configurePreset": "mingw-debug"
+        },
+        {
+            "name": "mingw-release",
+            "configurePreset": "mingw-release"
+        },
+        {
+            "name": "core-only",
+            "configurePreset": "core-only"
+        }
+    ],
+    "testPresets": [
+        {
+            "name": "mingw-debug",
+            "configurePreset": "mingw-debug",
+        "output": {
+            "outputOnFailure": true
+        },
+        "environment": {
+            "PATH": "C:/Qt/6.12.0/mingw_64/bin;C:/Qt/Tools/mingw1310_64/bin;$penv{PATH}"
+        }
+        },
+        {
+            "name": "mingw-release",
+            "configurePreset": "mingw-release",
+        "output": {
+            "outputOnFailure": true
+        },
+        "environment": {
+            "PATH": "C:/Qt/6.12.0/mingw_64/bin;C:/Qt/Tools/mingw1310_64/bin;$penv{PATH}"
+        }
+        }
+    ]
+}

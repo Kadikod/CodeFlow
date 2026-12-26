@@ -1,0 +1,52 @@
+{
+    "cmake.useCMakePresets": "never",
+    "cmake.configureOnOpen": true,
+    "cmake.ignoreKit": true,
+    "cmake.generator": "Ninja",
+    "cmake.buildDirectory": "C:/Users/user/QtBuild/new_repo",
+    "cmake.configureSettings": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_PREFIX_PATH": "C:/Qt/6.12.0/mingw_64",
+        "CMAKE_CXX_COMPILER": "C:/Qt/Tools/mingw1310_64/bin/g++.exe",
+        "CMAKE_MAKE_PROGRAM": "C:/Qt/Tools/Ninja/ninja.exe",
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
+    },
+    "cmake.environment": {
+        "PATH": "C:/Qt/6.12.0/mingw_64/bin;C:/Qt/Tools/mingw1310_64/bin;C:/Qt/Tools/Ninja;${env:PATH}"
+    },
+    "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+    "C_Cpp.default.compileCommands": "C:/Users/user/QtBuild/new_repo/compile_commands.json",
+    "C_Cpp.default.compilerPath": "C:/Qt/Tools/mingw1310_64/bin/g++.exe",
+    "C_Cpp.default.intelliSenseMode": "windows-gcc-x64",
+    "C_Cpp.default.cppStandard": "c++20",
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/include",
+        "C:/Qt/6.12.0/mingw_64/include",
+        "C:/Qt/6.12.0/mingw_64/include/QtCore",
+        "C:/Qt/6.12.0/mingw_64/include/QtGui",
+        "C:/Qt/6.12.0/mingw_64/include/QtWidgets",
+        "C:/Qt/6.12.0/mingw_64/mkspecs/win32-g++"
+    ],
+    "C_Cpp.default.defines": [
+        "QT_CORE_LIB",
+        "QT_GUI_LIB",
+        "QT_WIDGETS_LIB"
+    ],
+    "clangd.arguments": [
+        "--query-driver=C:/Qt/Tools/mingw1310_64/bin/g++.exe",
+        "--compile-commands-dir=C:/Users/user/QtBuild/new_repo",
+        "--background-index"
+    ],
+    "clangd.fallbackFlags": [
+        "-std=c++17",
+        "-IC:/Users/user/new_repo/include",
+        "-isystemC:/Qt/6.12.0/mingw_64/include",
+        "-isystemC:/Qt/6.12.0/mingw_64/include/QtCore",
+        "-isystemC:/Qt/6.12.0/mingw_64/include/QtGui",
+        "-isystemC:/Qt/6.12.0/mingw_64/include/QtWidgets",
+        "-isystemC:/Qt/6.12.0/mingw_64/mkspecs/win32-g++",
+        "-DQT_CORE_LIB",
+        "-DQT_GUI_LIB",
+        "-DQT_WIDGETS_LIB"
+    ]
+}

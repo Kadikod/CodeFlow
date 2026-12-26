@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/">
+        <file>styles/codeflow.qss</file>
+    </qresource>
+</RCC>
